@@ -1,0 +1,120 @@
+\documentclass[10pt, letterpaper]{article}
+
+% Packages:
+\usepackage[
+    ignoreheadfoot,
+    top=1.8 cm,
+    bottom=1.8 cm,
+    left=1.8 cm,
+    right=1.8 cm,
+    footskip=1.0 cm,
+]{geometry}
+\usepackage[explicit]{titlesec}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage[dvipsnames]{xcolor}
+\definecolor{primaryColor}{RGB}{0, 0, 0}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fontspec}
+\usepackage{fontawesome5}
+
+% Clean List Settings:
+\setlist[itemize]{label=\faAngleRight, leftmargin=1.2pc, noitemsep, topsep=2pt, parsep=0pt}
+
+\pagestyle{empty}
+\setcounter{secnumdepth}{0}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+
+\titleformat{\section}{
+    \bfseries\large\color{primaryColor}
+}{}{0pt}{#1}[\titlerule]
+
+\titlespacing{\section}{0pt}{14pt}{6pt}
+
+\newcommand{\educationItem}[4]{
+    \noindent \textbf{#1} \hfill #2 \\
+    \noindent #3 \hfill #4 \\
+    \vspace{4pt}
+}
+
+\newcommand{\projectItem}[3]{
+    \noindent \textbf{#1} \hfill \textit{#2} \\
+    \vspace{-2pt}
+    \begin{itemize}
+        #3
+    \end{itemize}
+    \vspace{6pt}
+}
+
+\begin{document}
+
+% HEADER SECTION
+\begin{center}
+    {\Huge \bfseries NAME} \\
+    \vspace{6pt}
+    \small
+    \faPhone \ +91 xxxxxxxxxx \ | \ 
+    \faEnvelope \ \href{mailto:itzmesanjay74@gmail.com}{xxxxxxxxxxxx@xxx.com} \ | \ 
+    \faMapMarker* \ Current Location \\
+    \vspace{4pt}
+    \faLinkedin \ \href{https://www.linkedin.com/in/sanjay-k-79a681385/}{linkedin Profile Link} \ | \ 
+    \faGithub \ \href{https://github.com/Sanjay7124}{GitHub Profile Link}
+\end{center}
+
+\vspace{-4pt}
+
+% EDUCATION SECTION
+\section{Education}
+\educationItem{Collage/School Name }{Collage Location}{Degree and course and speciliztion if there}{Strating -- Ending Year}
+\textsc{Cumulative CGPA: N/A (Status: Completed or pursuing)}
+
+\educationItem{Collage/School Name }{Collage Location}{Degree and course and speciliztion if there}{Strating -- Ending Year}
+\textsc{Cumulative CGPA: N/A (Status: Completed or pursuing)}
+
+% SKILLS SECTION
+\section{Techinical \& Professional Skills}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+    \textbf{Programming \& Databases:} & Python , C, C++, SQL, Java \\
+
+    \textbf{AI, Vision \& Algorithms:} & Computer Vision (OpenCV), Deep Learning (CNN, ANN), Machine Learning, Image Processing, Object Detection, Spatial Measurement Logic, Natural Language Processing \\
+    
+    \textbf{Frameworks \& Developer Tools:} & PyTorch, TensorFlow, Scikit-learn, Pandas, NumPy, Streamlit, Git/GitHub, Linux (Ubuntu, Kali), VS Code \\
+    
+    \textbf{Professional Attributes:} & R\&D Problem Solving, Algorithmic Optimization, Cross-functional Collaboration, Systematic Debugging
+\end{tabularx}
+
+% PROJECTS SECTION
+\section{Projects}
+
+\projectItem{Project Name / Title}{Languages or Tools for devlopment}{
+    \item Project abstract or explanation Like: Developed an automated computer vision application using Python and OpenCV to extract real-time spatial dimensions (length and width) of physical targets via webcam visual feeds.
+    \item Engineered low-latency image processing and edge-detection algorithms to minimize measurement variance and optimize spatial coordinate precision across dynamic video feeds.
+    \item Executed systematic algorithm profiling and iterative software testing to isolate vision pipeline bottlenecks, improving tracking script reliability and measurement accuracy.
+}
+
+\projectItem{Project Name / Title}{Languages or Tools for devlopment}{
+    \item Project abstract or explanation Like: Developed an automated computer vision application using Python and OpenCV to extract real-time spatial dimensions (length and width) of physical targets via webcam visual feeds.
+    \item Engineered low-latency image processing and edge-detection algorithms to minimize measurement variance and optimize spatial coordinate precision across dynamic video feeds.
+    \item Executed systematic algorithm profiling and iterative software testing to isolate vision pipeline bottlenecks, improving tracking script reliability and measurement accuracy.
+}
+% CERTIFICATIONS SECTION
+\section{Certifications}
+\begin{itemize}
+    \item \textbf{Certificate1 } -- Issued By (Month Year)
+    \item \textbf{Certificate2 } -- Issued By (Month Year)
+    \item \textbf{Certificate3 } -- Issued By (Month Year)
+    \item \textbf{Certificate4 } -- Issued By (Month Year)
+    \item \textbf{Certificate5 } -- Issued By (Month Year)
+    \item \textbf{Certificate6 } -- Issued By (Month Year)
+
+\end{itemize}
+
+% LANGUAGES SECTION
+\section{Languages}
+\begin{itemize}
+    \item \textbf{Language 1}, \textbf{Language 2} 
+\end{itemize}
+
+\end{document}
